@@ -1,0 +1,57 @@
+{
+ "root": "angular/langgraph-typescript",
+ "savedAt": "2026-12-23",
+ "pages": {
+  "/angular/langgraph-typescript": [
+   "/angular/langgraph-typescript/backend/copilot-runtime",
+   "/angular/langgraph-typescript/inspector",
+   "/angular/langgraph-typescript/intelligence/overview"
+  ],
+  "/angular/langgraph-typescript/frontend-tools": [],
+  "/angular/langgraph-typescript/build-with-agents": [],
+  "/angular/langgraph-typescript/generative-ui": [],
+  "/angular/langgraph-typescript/webmcp": [
+   "/angular/langgraph-typescript/frontend-tools"
+  ],
+  "/angular/langgraph-typescript/multi-agent/subagents": [
+   "/angular/langgraph-typescript/shared-state",
+   "/angular/langgraph-typescript/shared-state/streaming"
+  ],
+  "/angular/langgraph-typescript/community-frameworks": [],
+  "/angular/langgraph-typescript/prebuilt-components": [],
+  "/angular/langgraph-typescript/custom-look-and-feel/slots": [],
+  "/angular/langgraph-typescript/custom-look-and-feel/headless-ui": [],
+  "/angular/langgraph-typescript/telemetry": [],
+  "/angular/langgraph-typescript/custom-look-and-feel/css": [],
+  "/angular/langgraph-typescript/voice": [
+   "/angular/langgraph-typescript/voice"
+  ],
+  "/angular/langgraph-typescript/prebuilt-components/copilot-threads-drawer": [],
+  "/angular/langgraph-typescript/generative-ui/tool-based": [],
+  "/angular/langgraph-typescript/generative-ui/tool-rendering": [],
+  "/angular/langgraph-typescript/multimodal-attachments": [],
+  "/angular/langgraph-typescript/headless-threads": [],
+  "/angular/langgraph-typescript/generative-ui/a2ui": [],
+  "/angular/langgraph-typescript/human-in-the-loop": [],
+  "/angular/langgraph-typescript/generative-ui/mcp-apps": [],
+  "/angular/langgraph-typescript/human-in-the-loop/useInterrupt": [],
+  "/angular/langgraph-typescript/human-in-the-loop/headless": [],
+  "/angular/langgraph-typescript/shared-state/agent-readonly": [],
+  "/angular/langgraph-typescript/shared-state": [],
+  "/angular/langgraph-typescript/runtime-server-adapter": [
+   "/angular/langgraph-typescript/intelligence/quickstart"
+  ],
+  "/angular/langgraph-typescript/auth": [
+   "/angular/langgraph-typescript/backend/copilot-runtime",
+   "/angular/langgraph-typescript/backend/runtime-endpoints",
+   "/angular/langgraph-typescript/runtime-server-adapter"
+  ],
+  "/angular/langgraph-typescript/generative-ui/open-generative-ui": [],
+  "/angular/langgraph-typescript/inspector": [
+   "/angular/langgraph-typescript/troubleshooting/event-inspector"
+  ],
+  "/angular/langgraph-typescript/vs-code-extension": [
+   "/angular/langgraph-typescript/troubleshooting/event-inspector"
+  ]
+ }
+}

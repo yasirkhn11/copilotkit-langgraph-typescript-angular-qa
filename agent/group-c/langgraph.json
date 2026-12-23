@@ -1,0 +1,11 @@
+{
+  "node_version": "20",
+  "dependencies": [".."],
+  "graphs": {
+    "frontend_tools": "../src/showcase/frontend-tools.ts:graph",
+    "subagents": "../src/showcase/subagents.ts:graph",
+    "agent_app_context_graph": "../src/showcase/agent-app-context-graph.ts:graph",
+    "agent_app_context_prebuilt": "../src/showcase/agent-app-context-prebuilt.ts:agenticChatGraph"
+  },
+  "env": "../.env"
+}
